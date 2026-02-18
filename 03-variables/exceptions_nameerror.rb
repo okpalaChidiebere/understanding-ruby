@@ -1,0 +1,1 @@
+puts favorite_food # runtime NameError of favorite_food variable undefined

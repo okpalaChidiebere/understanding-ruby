@@ -1,0 +1,1 @@
+put "4" + 3 #TypeError. Ruby will try to concat two strings but we gat it 3 as Integer instead of second string

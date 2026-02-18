@@ -1,0 +1,7 @@
+# the gemfile will reach out to ruby website and download all the library
+
+source "https://rubygems.org/" #required
+
+gem "faker", "~> 3.6.0" # we use ~ to allow any version 3.6.* to be supported
+
+# you run `bundle install` in the cli to install all libraries
